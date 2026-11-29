@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "WebShield CORS & Supply Chain Auditor",
   "version": "0.1.0",
-  "description": "Audita configuraciones CORS y riesgos básicos de recursos JavaScript de terceros desde el navegador.",
+  "description": "Auditoria de configuraciones CORS y riesgos básicos de recursos JavaScript de terceros desde el navegador.",
   "minimum_chrome_version": "120",
   "permissions": [
     "activeTab",

@@ -16,11 +16,7 @@ Ciberseguridad UNIR
 - El modo protección queda deliberadamente desactivado como mitigación real en esta primera versión.
 
 ## Instalación local
-1. Abrir `chrome://extensions/`.
-2. Activar "Modo de desarrollador".
-3. Seleccionar "Cargar descomprimida".
-4. Elegir la carpeta `extension/`.
-5. Abrir una página HTTP/HTTPS, pulsar WebShield y ejecutar "Auditar página actual".
+
 
 ## Siguiente iteración del TFE
 - Motor de reglas CORS más completo.
