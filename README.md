@@ -1,5 +1,5 @@
 
-# WebShield CORS & Supply Chain Auditor
+# WebShield Auditor
 
 MVP de una extensión Chrome Manifest V3 para un TFE de ciberseguridad.
 Tema de Titulación
