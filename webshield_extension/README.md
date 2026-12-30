@@ -1,5 +1,5 @@
 
-# WebShield CORS & Supply Chain Auditor
+# WebShieldAuditor
 
 MVP de una extensión Chrome Manifest V3 para un TFE de ciberseguridad.
 Tema de Titulación
@@ -16,7 +16,6 @@ Ciberseguridad UNIR
 - El modo protección queda deliberadamente desactivado como mitigación real en esta primera versión.
 
 ## Instalación local
-
 
 ## Siguiente iteración del TFE
 - Motor de reglas CORS más completo.
